@@ -74,4 +74,27 @@ dataen bliver sendt videre til data behandling
 dataen bliver gemt 
 data behandlingen sender nu data modtaget ud til redigering, sletning og afmærkning punkterne på listerne 
 
-redigerings knappen har en event listener som lytter efter hvornår der bliver 
+redigerings knappen har en event listener som lytter efter hvornår der bliver trykket på knappen hvor efter der bliver bygget en modal 
+modalen har 2 felter og 2 knapper 
+et felt er til titlen det andet felt er til brødteksten hvor i man kan redigere både titlen og brød teksten 
+der er en knap til at gemme og der er en knap til at fortryde 
+der er en event listener som lytter til gem knappen og som redigere og gemmer ny data 
+der er en event listener som lytter til fortryd knappen som fjerner redigeret data og sørger for det er den gamle data som stadig forbliver gemt i listen 
+efter der bliver trykket på en af de to knapper så vil modalen blive lukket 
+der er en event listener som lytter på om der bliver trykket på det x der er i højre hjørne af modalen og som lukker modalen uden ændringer 
+
+
+sletnings knappen 
+der er en event listener som lytter på om der bliver trykket på papirskurvs knappen 
+efter der bliver trykket på knappen vil en lille modal åbne sig med 2 knapper 
+der er en event listener for begge knapper som lytter om der bliver klippet på knappen 
+en lytter til en ja knap og en lytter til en nej knap 
+der er en lille tekst over knapperne som spørg om brugeren er sikker på om de vil slette deres liste 
+bliver der trykket ja vil modalen lukke og listens data vil blive fjernet hvis der bliver trykket på nej vil modalen lukke og listen vil forblive som før 
+
+
+afmærknings knappen 
+
+til venstre i listen er der et hvidt felt hvor brugeren kan trykke når de er færdige med opgaven 
+en event listner vil lytte om der bliver trykket på denne knap og hvis der bliver trykket vil knappen ændre farve for at indikere at opgaven er færdig 
+bliver der trykket på knappen igen vil den igen blive hvid hvis brugeren har trykket på knappen ved et uheld ville han/hun kunne stille det som værende ikke gennemført 
